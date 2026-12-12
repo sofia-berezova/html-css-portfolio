@@ -1,5 +1,8 @@
 # 06 — Box Model
 
+## 📸 Screenshot
+![Screenshot](./screenshot.png)
+
 ## 🎯 Task
 Learning CSS Box Model fundamentals: borders, margins, padding, and alignment basics.
 
