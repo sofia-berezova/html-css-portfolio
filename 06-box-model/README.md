@@ -1,13 +1,13 @@
-# 06 — Блочная модель (Box Model)
- 
-## 🎯 Задача
-Изучение основ блочной модели CSS: рамки, отступы (внутренние и внешние) и основы выравнивания элементов.
- 
-## 🧩 Что отработано
-- Свойство `border` (рамки), `border-radius` (скругление углов)
-- Внешние отступы `margin` и внутренние отступы `padding`
-- Позиционирование элементов с помощью `display: inline-flex` и `flex-direction: column`
-- Выравнивание контента по центру (`align-items`, `justify-content`, `text-align`)
- 
-## 🧪 Технологии
+# 06 — Box Model
+
+## 🎯 Task
+Learning CSS Box Model fundamentals: borders, margins, padding, and alignment basics.
+
+## 🧩 Topics Covered
+- `border` and `border-radius`
+- External `margin` and internal `padding`
+- Positioning with `display: inline-flex` and `flex-direction: column`
+- Content alignment (`align-items`, `justify-content`, `text-align`)
+
+## 🧪 Technologies
 HTML5, CSS3 (Flexbox)
