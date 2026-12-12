@@ -1,5 +1,8 @@
 # 18 — Live Icon Animation
 
+## 📸 Screenshot
+![Screenshot](./screenshot.png)
+
 ## 🎯 Task
 Creating an interactive icon that enlarges and restores color on hover.
 
