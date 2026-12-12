@@ -1,14 +1,14 @@
-# 04 — Форматирование текста и стилизация
- 
-## 🎯 Задача
-Изучение возможностей форматирования текста в HTML и CSS, а также стилизация фрагментов кода.
- 
-## 🧩 Что отработано
-- Выделение текста курсивом (`<i>`) и жирным шрифтом (через CSS `font-weight`)
-- Использование тега `<pre>` для сохранения пробелов и форматирования кода
-- Стилизация текста через CSS: `text-decoration-line`, `text-decoration-style`, `color`, `background-color`
-- Работа со спецсимволами (`&lt;` и `&gt;`)
-- Группировка стилей для нескольких тегов (через запятую: `h1, h3`)
- 
-## 🧪 Технологии
+# 04 — Text Formatting & Styling
+
+## 🎯 Task
+Exploring text formatting capabilities in HTML and CSS, and styling code snippets.
+
+## 🧩 Topics Covered
+- Italic (`<i>`) and bold text (via CSS `font-weight`)
+- Using `<pre>` tag to preserve spaces and format code
+- Text styling via CSS: `text-decoration-line`, `text-decoration-style`
+- Grouping styles for multiple tags (`h1, h3`)
+- Working with special characters (`&lt;` and `&gt;`)
+
+## 🧪 Technologies
 HTML5, CSS3
