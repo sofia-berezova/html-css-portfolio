@@ -1,5 +1,8 @@
 # 07 — Footer & CSS Grid
 
+## 📸 Screenshot
+![Screenshot](./screenshot.png)
+
 ## 🎯 Task
 Creating a website footer using CSS Grid for layout and adding hover effects to icons.
 
