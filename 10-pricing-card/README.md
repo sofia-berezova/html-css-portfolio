@@ -1,5 +1,8 @@
 # 10 — Pricing Card
 
+## 📸 Screenshot
+![Screenshot](./screenshot.png)
+
 ## 🎯 Task
 Creating a styled pricing plan card using shadows, spacing, and Flexbox.
 
