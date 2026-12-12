@@ -1,5 +1,8 @@
 # 19 — Sidebar & Content Layout
 
+## 📸 Screenshot
+![Screenshot](./screenshot.png)
+
 ## 🎯 Task
 Creating an animated sidebar navigation menu that expands on hover, alongside a content area.
 
