@@ -1,5 +1,8 @@
 # 01 — HTML & CSS Basics
 
+## 📸 Screenshot
+![Screenshot](./screenshot.png)
+
 ## 🎯 Task
 Introduction to HTML document structure and basic CSS capabilities.
 
