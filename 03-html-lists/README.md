@@ -1,5 +1,8 @@
 # 03 — HTML Lists
 
+## 📸 Screenshot
+![Screenshot](./screenshot.png)
+
 ## 🎯 Task
 Exploring different types of HTML lists, their nesting, and styling via CSS.
 
