@@ -1,13 +1,13 @@
-# 08 — Неоновая кнопка
- 
-## 🎯 Задача
-Создание красивой анимированной кнопки с эффектом неонового свечения.
- 
-## 🧩 Что отработано
-- Свойство `box-shadow` для создания свечения
-- Псевдокласс `:hover` для изменения стиля при наведении
-- Свойство `transition` для плавности анимации
-- Трансформация размера через `transform: scale()`
- 
-## 🧪 Технологии
-HTML5, CSS3 (Анимации)
+# 08 — Neon Button
+
+## 🎯 Task
+Creating a beautiful animated button with a neon glow effect.
+
+## 🧩 Topics Covered
+- `box-shadow` for creating glow effects
+- `:hover` pseudo-class for changing styles
+- `transition` for smooth animations
+- Scaling via `transform: scale()`
+
+## 🧪 Technologies
+HTML5, CSS3 (Animations)
