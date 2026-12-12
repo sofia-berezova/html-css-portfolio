@@ -1,5 +1,8 @@
 # 12 — Input Forms
 
+## 📸 Screenshot
+![Screenshot](./screenshot.png)
+
 ## 🎯 Task
 Exploring various `<input>` types and their attributes.
 
