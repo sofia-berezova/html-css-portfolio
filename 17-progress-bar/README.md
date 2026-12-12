@@ -1,5 +1,8 @@
 # 17 — Infinite Progress Bar
 
+## 📸 Screenshot
+![Screenshot](./screenshot.png)
+
 ## 🎯 Task
 Creating an infinite loading progress bar using CSS animations.
 
