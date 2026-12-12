@@ -1,5 +1,8 @@
 # 14 — CSS Animation
 
+## 📸 Screenshot
+![Screenshot](./screenshot.png)
+
 ## 🎯 Task
 Creating animations using `@keyframes` and the `animation` property.
 
