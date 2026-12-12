@@ -1,5 +1,8 @@
 # 09 — Block & Inline Elements
 
+## 📸 Screenshot
+![Screenshot](./screenshot.png)
+
 ## 🎯 Task
 Understanding the difference between block (`div`) and inline (`span`) elements.
 
