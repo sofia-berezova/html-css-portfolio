@@ -1,5 +1,8 @@
 # 04 — Text Formatting & Styling
 
+## 📸 Screenshot
+![Screenshot](./screenshot.png)
+
 ## 🎯 Task
 Exploring text formatting capabilities in HTML and CSS, and styling code snippets.
 
