@@ -3,37 +3,122 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vehicle & Lorem Ipsum</title>
+    <title>HTML Lists</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>Vehicle</h1>
-    <p>A vehicle (from Latin: vehiculum<sup class="class_sup">[1]</sup>) is a machine that transports people or cargo. Vehicles include wagons,
-    bicycles, motor vehicles (motorcycles, car, trucks, buses), railed vehicles (trains, trams), watercraft (ships,
-    boats), amphibious vehicles, aircraft (airplanes, helicopters) and spacecraft.<sup class="class_sup">[2]</sup>
-    </p>
-    <p>Land vehicles are classified broadly by what is used to apply steering and drive forces against the ground:
-       wheeled, tracked, railed or skied. ISO 3833-1977 is the standard, also internationally used in legislation, for
-       road vehicles types, terms and definitions.<sup class="class_sup">[3]</sup>
-    </p>
-    <hr>
-    <small>[1] - "vehicle, n.", OED Online, Oxford University Press, November 2010</small><br>
-    <small>[2] - Halsey, Wiliam D. (Editorial Director): MacMillan Contemporary Dictionary, page 1106. MacMillan Publishing, 1979.</small><br>
-    <small>[3] - ISO 3833:1977 Road vehicles-Types-Terms and definitions Webstore.anis.org</small>
-
-    <h1>Lorem Ipsum</h1>
-    <h4><i>"Neque porro quisquam est qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit..."</i></h4>
-    <p class="class2">Lorem <sup class="class_sup">[1]</sup> ipsum dolor sit amet consectetur adipisicing elit. Nostrum autem reiciendis possimus reprehenderit repellat modi necessitatibus incidunt nemo, soluta aspernatur optio, illo sapiente, sint similique.</p>
-    <hr class="class2">
-    <small class="class2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Cumque beatae voluptate culpa sapiente maiores ad qui ratione.</small>
-
-    <img class="class2" src="cat.png" width="100px" height="100px" alt="Cat">
-
-    <div id="myid1">
-        <p class="myclass1">Player 1:</p>
-        <span class="myclass3">2♣</span><span class="myclass2">9♥</span><span class="myclass2">6♥</span><span class="myclass2">A♦</span><span class="myclass3">Q♠</span><span class="myclass3">J♣</span>
-        <p class="myclass1">Player 2:</p>
-        <span class="myclass2">3♥</span><span class="myclass3">A♣</span><span class="myclass3">10♣</span><span class="myclass2">K♦</span><span class="myclass3">8♠</span><span class="myclass2">3♥</span>
-    </div>
+     <h1>Ordered list &lt;ol&gt; &lt;li&gt; &lt;/li&gt; &lt;/ol&gt;</h1>
+     <ol reversed>
+        <li>Monitor</li>
+        <li>Projector</li>
+        <li>Headphones</li>
+     </ol>
+     <p>Languages and frameworks for web development</p>
+     <ol id="list1">
+        <li>HTML - Hyper Text Markup Language</li>
+        <li>CSS - Cascade Style Sheets</li>
+        <li>JavaScript - programming language responsible for interactivity on a web page</li>
+        <li value="7">Python - scripting programming language</li>
+        <li>Bootstrap, Bulma - CSS frameworks</li>
+     </ol>
+     <h1>Unordered list &lt;ul&gt; &lt;li&gt; &lt;/li&gt; &lt;/ul&gt;</h1>
+     <ul id="list2">
+        <li>Sweden in port</li>
+        <li>Kazakhstan, Almaty</li>
+        <li>Saint Petersburg</li>
+        <li>Karelia</li>
+        <li>Italy, Sicily</li>
+        <li>Kazakhstan, Astana</li>
+     </ul>
+     <h1>Nested lists</h1>
+     <p>Ordered list containing unordered list</p>
+     <ol>
+          <li>Castles
+            <ul>
+               <li>Brandenburg Castle</li>
+               <li>Taplaken Castle</li>
+            </ul>
+          </li>
+          <li>Forts
+            <ul>
+               <li>Fort 11 Dönhoff</li>
+               <li>Fort Schanz</li>
+            </ul>
+          </li>
+     </ol>
+     <p>Ordered list containing ordered list</p>
+     <ol>
+      <li>Winter sports
+         <ol>
+            <li>Hockey</li>
+            <li>Skiing</li>
+         </ol>
+      </li>
+      <li>Summer sports
+         <ol>
+            <li>Relaxing</li>
+            <li>Rollerblading</li>
+         </ol>
+      </li>
+     </ol>
+     <h1>Categories</h1>
+     <ul id="list3">
+      <li>Biographies (255)</li>
+      <li>Action (1581)</li>
+      <li>Westerns (76)</li>
+      <li>Military (237)</li>
+      <li>Detectives (627)</li>
+      <li>Documentary (64)</li>
+      <li>Drama (2814)</li>
+      <li>Historical (237)</li>
+      <li>Comedy (1983)</li>
+     </ul>
+     <h1>Attractions of famous cities</h1>
+     <ol>
+      <li>Attractions of Paris
+       <ol>
+         <li>Eiffel Tower</li>
+         <li>Notre-Dame de Paris</li>
+         <li>Triumphal Arch</li>
+         <li>Les Invalides</li>
+         <li>Sacré-Cœur</li>
+         <li>Panthéon</li>
+         <li>Pont Alexandre III</li>
+         <li>Louvre</li>
+         <li>Conciergerie</li>
+         <li>Montparnasse Tower</li>
+         <li>Champs-Élysées</li>
+       </ol>
+       </li>
+       <li>Attractions of Rome
+         <ol>
+            <li>Appian Way</li>
+            <li>Arch of Constantine</li>
+            <li>Villa Borghese</li>
+            <li>Galleria Borghese</li>
+            <li>Spanish Steps</li>
+            <li>Capitoline Hill</li>
+            <li>Colosseum</li>
+            <li>Vatican Museums</li>
+            <li>Palatine Hill</li>
+            <li>Pantheon</li>
+         </ol>
+       </li>
+     </ol>
+     <h1 id="list4">Requirements for a candidate at IT-Softwear</h1>
+     <p>During the interview, the following indicators are evaluated first:</p>
+     <ol>
+         <li>Candidate's knowledge and skills</li>
+         <li>Education</li>
+         <li>Experience in IT</li>
+         <li>Teamwork skills</li>
+     </ol>
+     <p>After successfully passing the interview, the candidate will be offered the following tests:</p>
+     <ol>
+         <li value="5">English language proficiency test</li>
+         <li>External certification</li>
+         <li>Knowledge assessment</li>
+         <li>Performance assessment under tight deadlines</li>
+     </ol>
 </body>
 </html>
