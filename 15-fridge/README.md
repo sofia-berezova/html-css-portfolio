@@ -1,5 +1,8 @@
 # 15 — Fridge (Box Model)
 
+## 📸 Screenshot
+![Screenshot](./screenshot.png)
+
 ## 🎯 Task
 Creating a visual representation of a fridge with food items using CSS Flexbox and Box Model.
 
