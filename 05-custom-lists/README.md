@@ -1,5 +1,8 @@
 # 05 — Custom Lists & Markers
 
+## 📸 Screenshot
+![Screenshot](./screenshot.png)
+
 ## 🎯 Task
 Learning definition lists (`<dl>`) and replacing standard list markers with custom images.
 
