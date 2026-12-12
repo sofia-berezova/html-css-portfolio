@@ -1,13 +1,13 @@
-# 05 — Списки определений и кастомные маркеры
- 
-## 🎯 Задача
-Изучение списков определений (`<dl>`) и замена стандартных маркеров списка на собственные изображения.
- 
-## 🧩 Что отработано
-- Создание списков определений с помощью тегов `<dl>`, `<dt>` (термин) и `<dd>` (описание)
-- Замена маркеров списка на картинки через CSS-свойство `list-style-image`
-- Работа с относительными путями к изображениям
-- Вложенные списки и применение разных иконок для разных групп (времена года, платформы)
- 
-## 🧪 Технологии
+# 05 — Custom Lists & Markers
+
+## 🎯 Task
+Learning definition lists (`<dl>`) and replacing standard list markers with custom images.
+
+## 🧩 Topics Covered
+- Creating definition lists with `<dl>`, `<dt>`, and `<dd>`
+- Replacing list markers with images via `list-style-image`
+- Using relative paths for images
+- Applying different icons for different groups
+
+## 🧪 Technologies
 HTML5, CSS3
