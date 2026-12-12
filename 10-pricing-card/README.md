@@ -1,13 +1,13 @@
-# 10 — Карточка тарифа (Pricing Card)
- 
-## 🎯 Задача
-Создание стилизованной карточки с тарифным планом, используя тени, отступы и Flexbox для выравнивания.
- 
-## 🧩 Что отработано
-- Создание теней через `box-shadow`
-- Стилизация кнопок и эффект наведения (`:hover`)
-- Центрирование карточки на странице через `display: flex` для `body`
-- Выравнивание элементов внутри карточки через `flex-direction: column`
- 
-## 🧪 Технологии
+# 10 — Pricing Card
+
+## 🎯 Task
+Creating a styled pricing plan card using shadows, spacing, and Flexbox.
+
+## 🧩 Topics Covered
+- Creating shadows with `box-shadow`
+- Styling buttons and `:hover` effects
+- Centering a card via `display: flex` on `body`
+- Aligning elements inside the card via `flex-direction: column`
+
+## 🧪 Technologies
 HTML5, CSS3 (Flexbox)
