@@ -1,12 +1,12 @@
-# 09 — Блочные и строчные теги
- 
-## 🎯 Задача
-Изучение разницы между блочными (`div`) и строчными (`span`) элементами, а также изменение их поведения через CSS.
- 
-## 🧩 Что отработано
-- Разница между `div` (занимает всю ширину) и `span` (занимает ширину текста)
-- Свойство `display: block`, `inline` и `inline-block`
-- Работа с рамками для наглядности границ элементов
- 
-## 🧪 Технологии
+# 09 — Block & Inline Elements
+
+## 🎯 Task
+Understanding the difference between block (`div`) and inline (`span`) elements.
+
+## 🧩 Topics Covered
+- Difference between `div` (full width) and `span` (content width)
+- `display: block`, `inline`, and `inline-block`
+- Using borders to visualize element boundaries
+
+## 🧪 Technologies
 HTML5, CSS3
