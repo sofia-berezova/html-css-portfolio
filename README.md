@@ -1,9 +1,9 @@
 # 👩‍💻 Web Portfolio: HTML & CSS Fundamentals
-
+ 
 A collection of my study projects completed during the Python course at TOP Academy. This repository demonstrates my foundational skills in semantic HTML markup, responsive CSS layout, and modern styling techniques.
-
+ 
 ## 📂 Projects List
-
+ 
 | # | Project Name | Technologies | Demo |
 |---|--------------|--------------|------|
 | 01 | [HTML & CSS Basics](./01-html-css-basics) | HTML5, CSS3 | [View Page](https://sofia-berezova.github.io/html-css-portfolio/01-html-css-basics/) |
@@ -20,12 +20,12 @@ A collection of my study projects completed during the Python course at TOP Acad
 | 12 | [Input Forms](./12-input-forms) | HTML5, CSS3 | [View Page](https://sofia-berezova.github.io/html-css-portfolio/12-input-forms/) |
 | 13 | [Photo Grid](./13-photo-grid) | HTML5, CSS3 | [View Page](https://sofia-berezova.github.io/html-css-portfolio/13-photo-grid/) |
 | 14 | [CSS Animation](./14-css-animation) | HTML5, CSS3 | [View Page](https://sofia-berezova.github.io/html-css-portfolio/14-css-animation/) |
-| 15 | Fridge (Box Model) | HTML5, CSS3 | [View Page](https://sofia-berezova.github.io/html-css-portfolio/15-fridge/) |
-| 16 | Text Formatting | HTML5, CSS3 | [View Page](https://sofia-berezova.github.io/html-css-portfolio/16-text-formatting/) |
-| 17 | Infinite Progress Bar | HTML5, CSS3 | [View Page](https://sofia-berezova.github.io/html-css-portfolio/17-progress-bar/) |
-| 18 | Live Icon Animation | HTML5, CSS3 | [View Page](https://sofia-berezova.github.io/html-css-portfolio/18-live-icon/) |
-| 19 | Sidebar & Content | HTML5, CSS3 | [View Page](https://sofia-berezova.github.io/html-css-portfolio/19-sidebar-content/) |
-
+| 15 | [Fridge (Box Model)](./15-fridge) | HTML5, CSS3 | [View Page](https://sofia-berezova.github.io/html-css-portfolio/15-fridge/) |
+| 16 | [Text Formatting Advanced](./16-text-formatting) | HTML5, CSS3 | [View Page](https://sofia-berezova.github.io/html-css-portfolio/16-text-formatting/) |
+| 17 | [Infinite Progress Bar](./17-progress-bar) | HTML5, CSS3 | [View Page](https://sofia-berezova.github.io/html-css-portfolio/17-progress-bar/) |
+| 18 | [Live Icon Animation](./18-live-icon) | HTML5, CSS3 | [View Page](https://sofia-berezova.github.io/html-css-portfolio/18-live-icon/) |
+| 19 | [Sidebar & Content](./19-sidebar-content) | HTML5, CSS3 | [View Page](https://sofia-berezova.github.io/html-css-portfolio/19-sidebar-content/) |
+ 
 ## 🛠️ Tech Stack
 - **HTML5** — Semantic markup
 - **CSS3** — Styling, Flexbox, Grid, Animations
