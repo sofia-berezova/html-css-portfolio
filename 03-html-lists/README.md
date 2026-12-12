@@ -1,14 +1,14 @@
-# 03 — Нумерованные и маркированные списки
- 
-## 🎯 Задача
-Изучение различных видов списков в HTML, их вложенности и стилизации через CSS.
- 
-## 🧩 Что отработано
-- Нумерованные списки `<ol>` и маркированные `<ul>`
-- Изменение нумерации (атрибуты `reversed` и `value`)
-- Создание вложенных списков (список в списке)
-- Стилизация маркеров списков через CSS (`list-style-type`: римские цифры, кружки, диски)
-- Использование спецсимволов (`&lt;` и `&gt;`)
- 
-## 🧪 Технологии
+# 03 — HTML Lists
+
+## 🎯 Task
+Exploring different types of HTML lists, their nesting, and styling via CSS.
+
+## 🧩 Topics Covered
+- Ordered `<ol>` and unordered `<ul>` lists
+- Changing numbering with `reversed` and `value` attributes
+- Creating nested lists
+- Styling list markers via CSS (`list-style-type`)
+- Using special characters (`&lt;`, `&gt;`)
+
+## 🧪 Technologies
 HTML5, CSS3
