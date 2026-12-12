@@ -1,13 +1,13 @@
-# 12 — Поля ввода и формы
- 
-## 🎯 Задача
-Изучение различных типов полей ввода `<input>` и их атрибутов.
- 
-## 🧩 Что отработано
-- Различные типы `<input>`: `text`, `password`, `radio`, `checkbox`, `color`, `date`, `time`, `file`, `range`, `email`
-- Атрибуты `placeholder`, `readonly`, `disabled`
-- Работа со слайдером (`type="range"`)
-- Вставка изображения и изменение его базовых размеров через HTML-атрибуты
- 
-## 🧪 Технологии
+# 12 — Input Forms
+
+## 🎯 Task
+Exploring various `<input>` types and their attributes.
+
+## 🧩 Topics Covered
+- Input types: `text`, `password`, `radio`, `checkbox`, `color`, `date`, `time`, `file`, `range`, `email`
+- Attributes: `placeholder`, `readonly`, `disabled`
+- Working with range sliders
+- Inserting images and resizing them via HTML attributes
+
+## 🧪 Technologies
 HTML5, CSS3
