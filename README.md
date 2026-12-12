@@ -20,6 +20,11 @@ A collection of my study projects completed during the Python course at TOP Acad
 | 12 | [Input Forms](./12-input-forms) | HTML5, CSS3 | [View Page](https://sofia-berezova.github.io/html-css-portfolio/12-input-forms/) |
 | 13 | [Photo Grid](./13-photo-grid) | HTML5, CSS3 | [View Page](https://sofia-berezova.github.io/html-css-portfolio/13-photo-grid/) |
 | 14 | [CSS Animation](./14-css-animation) | HTML5, CSS3 | [View Page](https://sofia-berezova.github.io/html-css-portfolio/14-css-animation/) |
+| 15 | Fridge (Box Model) | HTML5, CSS3 | [View Page](https://sofia-berezova.github.io/html-css-portfolio/15-fridge/) |
+| 16 | Text Formatting | HTML5, CSS3 | [View Page](https://sofia-berezova.github.io/html-css-portfolio/16-text-formatting/) |
+| 17 | Infinite Progress Bar | HTML5, CSS3 | [View Page](https://sofia-berezova.github.io/html-css-portfolio/17-progress-bar/) |
+| 18 | Live Icon Animation | HTML5, CSS3 | [View Page](https://sofia-berezova.github.io/html-css-portfolio/18-live-icon/) |
+| 19 | Sidebar & Content | HTML5, CSS3 | [View Page](https://sofia-berezova.github.io/html-css-portfolio/19-sidebar-content/) |
 
 ## 🛠️ Tech Stack
 - **HTML5** — Semantic markup
