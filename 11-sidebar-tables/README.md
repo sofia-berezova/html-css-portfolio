@@ -1,5 +1,8 @@
 # 11 — Sidebar & Tables
 
+## 📸 Screenshot
+![Screenshot](./screenshot.png)
+
 ## 🎯 Task
 Creating an animated sidebar menu and HTML tables with merged cells.
 
