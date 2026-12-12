@@ -1,5 +1,8 @@
 # 02 — CSS Classes & Images
 
+## 📸 Screenshot
+![Screenshot](./screenshot.png)
+
 ## 🎯 Task
 Connecting external CSS files, learning `class` and `id` attributes, and adding images.
 
