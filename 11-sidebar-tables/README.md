@@ -1,14 +1,14 @@
-# 11 — Боковое меню и Таблицы
- 
-## 🎯 Задача
-Создание анимированного бокового меню (Sidebar) и верстка таблиц с объединением ячеек.
- 
-## 🧩 Что отработано
-- Анимация ширины блока через `transition` при наведении (`:hover`)
-- Изменение прозрачности текста через `opacity`
-- Создание таблиц (`table`, `tr`, `td`, `th`)
-- Объединение ячеек по вертикали (`rowspan`) и по горизонтали (`colspan`)
-- Объединение границ таблицы через `border-collapse`
- 
-## 🧪 Технологии
+# 11 — Sidebar & Tables
+
+## 🎯 Task
+Creating an animated sidebar menu and HTML tables with merged cells.
+
+## 🧩 Topics Covered
+- Animating width via `transition` on `:hover`
+- Changing text visibility via `opacity`
+- Creating tables (`table`, `tr`, `td`, `th`)
+- Merging cells vertically (`rowspan`) and horizontally (`colspan`)
+- `border-collapse` for table borders
+
+## 🧪 Technologies
 HTML5, CSS3
