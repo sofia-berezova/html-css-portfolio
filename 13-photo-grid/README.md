@@ -1,12 +1,12 @@
-# 13 — Фотогалерея и CSS Grid
- 
-## 🎯 Задача
-Создание сетки изображений с помощью CSS Grid и изменение порядка их отображения с помощью свойства `order`.
- 
-## 🧩 Что отработано
-- Создание сетки из 2 колонок (`grid-template-columns: repeat(2, 1fr)`)
-- Изменение визуального порядка элементов без изменения HTML-кода (`order`)
-- Адаптивные изображения (`width: 100%`)
- 
-## 🧪 Технологии
+# 13 — Photo Grid
+
+## 🎯 Task
+Creating a photo grid using CSS Grid and changing the visual order of images.
+
+## 🧩 Topics Covered
+- Creating a 2-column grid (`grid-template-columns: repeat(2, 1fr)`)
+- Changing visual order without modifying HTML (`order`)
+- Responsive images (`width: 100%`)
+
+## 🧪 Technologies
 HTML5, CSS3 (Grid)
