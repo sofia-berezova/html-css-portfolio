@@ -1,12 +1,12 @@
-# 07 — Футер сайта и CSS Grid
- 
-## 🎯 Задача
-Создание подвала сайта (footer) с использованием CSS Grid для разметки сетки и эффекта наведения на иконки.
- 
-## 🧩 Что отработано
-- Свойство `display: grid` и `grid-template-columns`
-- Эффект черно-белого изображения через `filter: grayscale()` и его снятие при наведении (`:hover`)
-- Плавные переходы через `transition`
- 
-## 🧪 Технологии
+# 07 — Footer & CSS Grid
+
+## 🎯 Task
+Creating a website footer using CSS Grid for layout and adding hover effects to icons.
+
+## 🧩 Topics Covered
+- `display: grid` and `grid-template-columns`
+- Grayscale effect via `filter: grayscale()` and `:hover`
+- Smooth transitions via `transition`
+
+## 🧪 Technologies
 HTML5, CSS3 (Grid, Flexbox)
